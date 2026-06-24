@@ -4,7 +4,7 @@
     "main": "src/index",
     "dependencies": {},
     "devDependencies": {
-        "@babel/core": "7.2.0",
+        "@babel/core": "7.29.6",
         "@ocio/three-camera-utils": "^2.5.1",
         "babel-plugin-external-helpers": "^6.22.0",
         "babel-preset-env": "^1.7.0",
